@@ -6,19 +6,19 @@
 }
 
 body{
-    background:#1e1e1e;
+    background:#0f172a; /* changed */
 }
 
 /* Top Bar */
 .topbar{
-    background:#e6e6e6;
+    background:#f1f5f9; /* changed */
     padding:10px 40px;
     display:flex;
     align-items:center;
 }
 
 .logo-box{
-    background:#2c3e50;
+    background:#1e3a8a; /* slightly updated */
     color:#7fd0ff;
     padding:8px 10px;
     font-weight:bold;
@@ -27,13 +27,13 @@ body{
 }
 
 .brand{
-    color:red;
+    color:#e11d48; /* slightly modern red */
     font-weight:bold;
 }
 
 /* Hero Section */
 .hero{
-    background:#e10600;
+    background:#dc2626; /* updated red tone */
     color:white;
     padding:60px 80px;
     display:flex;
@@ -60,13 +60,14 @@ body{
 .info-section{
     display:grid;
     grid-template-columns: 1fr 1fr 1fr;
+    background:#111827; /* NEW background */
 }
 
 .info-box{
-    background:#7a0d0d;
+    background:#1f2937; /* changed */
     color:#fff;
     padding:40px 30px;
-    border-left:2px solid #e10600;
+    border-left:2px solid #dc2626;
 }
 
 .info-box h3{
@@ -77,8 +78,6 @@ body{
     font-size:13px;
     line-height:1.6;
 }
-
-
 
 @media(max-width: 992px){
 
@@ -101,6 +100,6 @@ body{
 
     .info-box{
         border-left:none;
-        border-top:2px solid #e10600;
+        border-top:2px solid #dc2626;
     }
 }

@@ -6,12 +6,11 @@
 }
 
 body{
-    background:#1e1e1e;
+    background:#111827; /* darker clean navy */
 }
 
-
 .topbar{
-    background:#f2efef;
+    background:#ffffff; /* clean white */
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -20,7 +19,7 @@ body{
 
 .topbar .logo{
     font-weight:bold;
-    color:#555;
+    color:#1f2937;
 }
 
 nav ul{
@@ -31,14 +30,14 @@ nav ul{
 
 nav ul li a{
     text-decoration:none;
-    color:#4cc4bb;
+    color:#f97316; /* orange accent */
     font-weight:bold;
     font-size:13px;
 }
 
 /* Hero Section */
 .hero{
-    background:#3bb6ad;
+    background:#2563eb; /* strong blue */
     text-align:center;
     padding:70px 20px;
     color:white;
@@ -47,7 +46,7 @@ nav ul li a{
 .hero .circle{
     width:120px;
     height:120px;
-    background:#0d3b66;
+    background:#f97316; /* orange contrast */
     border-radius:50%;
     display:flex;
     justify-content:center;
@@ -67,7 +66,7 @@ nav ul li a{
 
 /* Content Section */
 .content{
-    background:#f0f0f0;
+    background:#f3f4f6; /* light gray */
     display:grid;
     grid-template-columns: repeat(3,1fr);
     gap:30px;
@@ -76,14 +75,14 @@ nav ul li a{
 
 .column h3{
     margin-bottom:15px;
-    color:#333;
+    color:#111827;
 }
 
 .column p{
     font-size:14px;
     line-height:1.6;
     margin-bottom:10px;
-    color:#555;
+    color:#4b5563;
 }
 
 /* Center box styling */
@@ -97,11 +96,9 @@ nav ul li a{
     gap:20px;
 
     font-size:40px;
-    background-color: #3bb6ad;
+    background-color: #f97316; /* orange */
     border: 0;
 }
-
-
 
 @media(max-width: 992px){
 

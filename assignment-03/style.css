@@ -6,13 +6,14 @@
 }
 
 body {
-  color: #333;
+  color: #1f2937;
+  background: #f5f7fb;
 }
 
 /* HERO */
 .hero {
   height: 85vh;
-  background: url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429")
+  background: url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800")
     center/cover no-repeat;
   position: relative;
 }
@@ -20,7 +21,7 @@ body {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.35);
+  background: rgba(2, 6, 23, 0.55);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -32,18 +33,21 @@ body {
 .hero-overlay h1 {
   font-size: 2.4rem;
   font-weight: bold;
+  color: #ffffff;
 }
 
 .hero-overlay p {
   margin: 10px 0 20px;
+  color: #cbd5f5;
 }
 
 .hero-overlay button {
   padding: 10px 30px;
-  background: orange;
+  background: #f97316;
   border: none;
   color: white;
   cursor: pointer;
+  border-radius: 6px;
 }
 
 /* ACTIVITY */
@@ -52,6 +56,7 @@ body {
   gap: 40px;
   padding: 70px 10%;
   align-items: center;
+  background: #ffffff;
 }
 
 .activity-left {
@@ -59,7 +64,7 @@ body {
 }
 
 .activity-left h2 {
-  color: #003366;
+  color: #0f172a;
   margin-bottom: 15px;
 }
 
@@ -69,6 +74,12 @@ body {
 
 .activity-right img {
   width: 100%;
+  border-radius: 10px;
+}
+
+/* updated image */
+.activity-right img {
+  content: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
 }
 
 .nav-icons {
@@ -81,21 +92,23 @@ body {
 .nav-icons i {
   width: 30px;
   height: 30px;
-  border: 1px solid #ccc;
+  border: 1px solid #cbd5e1;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
+  color: #0f172a;
 }
 
 /* TOURISM */
 .tourism {
   padding: 60px 10%;
+  background: #f1f5f9;
 }
 
 .tourism h2 {
-  color: #003366;
+  color: #0f172a;
   margin-bottom: 40px;
 }
 
@@ -107,28 +120,31 @@ body {
 
 .tour-card {
   height: 160px;
-  background: #f2f4f8;
+  background: #ffffff;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 10px;
   text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
 }
 
 .tour-card i {
   font-size: 40px;
-  color: orange;
+  color: #f97316;
 }
 
 /* Choose */
 .choose {
   padding: 60px 10%;
   text-align: center;
+  background: #ffffff;
 }
 
 .choose h2 {
-  color: #003366;
+  color: #0f172a;
   margin-bottom: 20px;
 }
 
@@ -141,10 +157,12 @@ body {
 .tabs span {
   cursor: pointer;
   padding-bottom: 5px;
+  color: #475569;
 }
 
 .tabs .active {
-  border-bottom: 3px solid orange;
+  border-bottom: 3px solid #f97316;
+  color: #0f172a;
 }
 
 /* Responsive */
